@@ -1,0 +1,80 @@
+# Environment configurations
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Agent & workflows
+.agents/
+
+# Testing
+tests/
+smoke_test_*.py
+
+# Document types to ignore
+*.docx
+*.pdf
+*.xlsx
+*.csv
+
+# Python caches and builds
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.prefect/
+.ipynb_checkpoints/
+
+# Data processing outputs & caches
+data/processed/
+data/reports/*
+!data/reports/A32_Financial_Report_v2.html
+!data/reports/html/
+data/reports/html/*
+!data/reports/html/A32_Financial_Report_vNext.html
+!data/reports/eval_runs/
+*.duckdb
+*.json
+!data/reports/eval_runs/**/*.json
+
+!.agents/
+.agents/*
+!.agents/subagents/
+.agents/subagents/*
+!.agents/subagents/analyze.md
+!.agents/subagents/implement.md
+!.agents/subagents/review.md
+!.agents/manifests/
+.agents/manifests/*
+!.agents/manifests/coding-workflow.json
+!.agents/state/
+.agents/state/*
+!.agents/state/.gitignore
+!.agents/state/coding_workflow_init.template.json
+!.agents/workflows/
+.agents/workflows/*
+!.agents/workflows/coding-multi-agent.md
+!tests/
+tests/*
+!tests/test_coding_workflow_contracts.py
+!tests/test_coding_workflow_manifest_guardrails.py
+!tests/test_report_vnext_*.py
+!tests/smoke_test_vnext.py
+
+# RAG Output logs & text files
+out_*.txt
+deepseek_out.txt
+
+# IDEs and OS junk
+.vscode/
+desktop.ini
+**/desktop.ini
+.DS_Store
+
+# Temporary / Scratch files
+scratch/
+tmp/
+extract.py
+scratch_test.py
